@@ -7,7 +7,7 @@ This repository keeps our office's guides, templates, and sample records in one 
 ## Contents
 - `docs/` — documents and guides, such as the [office hours guide](docs/office-hours.md)
 - `templates/` — reusable templates, such as memos
-- `data/` — sample records (sample data only, never real personal data)
+- `data/` — sample records, such as the [office contacts sample](data/office-contacts-sample.md) (sample data only, never real personal data)
 - `assets/` — images and other media
 
 ## How to Use
